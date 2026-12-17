@@ -1,0 +1,15 @@
+# TODO: Crie um programa que receba do usuário o valor da gasolina
+# e do etanol, e informe para o usuário qual o melhor combustível
+# para se abastecer.
+# NOTE: compensa mais abastecer com etanol caso o valor do etanol
+# corresponda a até 75% do valor da gasolina.
+# NOTE: e não se esqueçam do detalhe mais importante de todos:
+# DIVIRTAM-SE!!! 😎
+gasolina = float(input("Digite o valor da gasolina: ").replace(",", "."))
+etanol = float(input("Digite o valor do etanol: ").replace(",", "."))
+media = gasolina * 0.75
+if etanol <= media:
+    print("Compensa abastecer com etanol")
+else:
+    print("Compensa abastecer com gasolina")
+    
